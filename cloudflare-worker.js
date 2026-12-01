@@ -277,6 +277,9 @@ function corsResponse(body, status, requestOrigin) {
  *                                 REGISTRATIONS_TOKEN secret set in the Cloudflare dashboard.
  *      add &delete=<id> to remove one entry (e.g. a test). */
 const REG_EVENTS = new Set(["csv-training-december-2026"]);
+// SHA-256 of the export key (the key itself is never stored in the code). A REGISTRATIONS_TOKEN
+// secret set in the Cloudflare dashboard, if present, takes precedence.
+const REG_TOKEN_SHA256 = "dc4e6f8439b15b68c56ac52462c13899e54133f8596ce528190cc14f69b079ed";
 const REG_FIELDS = ["id", "submitted_at", "name", "company", "job", "email", "phone", "participants", "pricing", "price_each_jod", "total_jod", "notes"];
 
 async function handleRegistration(request, env, origin) {
@@ -311,8 +314,18 @@ async function handleRegistration(request, env, origin) {
 async function exportRegistrations(url, env) {
   const token = url.searchParams.get("token") || "";
   const plain = (body, status) => new Response(body, { status, headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "no-store", "X-Robots-Tag": "noindex" } });
-  if (!env.REGISTRATIONS || !env.REGISTRATIONS_TOKEN) return plain("Registrations storage is not configured.", 503);
-  if (token.length < 16 || !timingSafeEqual(token, env.REGISTRATIONS_TOKEN)) return plain("Not authorised.", 403);
+  if (!env.REGISTRATIONS) return plain("Registrations storage is not configured.", 503);
+  let authorised = false;
+  if (token.length >= 16) {
+    if (env.REGISTRATIONS_TOKEN) {
+      authorised = timingSafeEqual(token, env.REGISTRATIONS_TOKEN);
+    } else {
+      const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(token));
+      const hex = [...new Uint8Array(digest)].map(b => b.toString(16).padStart(2, "0")).join("");
+      authorised = timingSafeEqual(hex, REG_TOKEN_SHA256);
+    }
+  }
+  if (!authorised) return plain("Not authorised.", 403);
   const event = REG_EVENTS.has(url.searchParams.get("event")) ? url.searchParams.get("event") : "csv-training-december-2026";
 
   const del = url.searchParams.get("delete");
