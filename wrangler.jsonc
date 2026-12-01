@@ -13,6 +13,12 @@
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page"
   },
+  "kv_namespaces": [
+    {
+      "binding": "REGISTRATIONS",
+      "id": "8654b1d56d454b4bb109d85fcb0fa07a"
+    }
+  ],
   "compatibility_flags": [
     "nodejs_compat"
   ]
