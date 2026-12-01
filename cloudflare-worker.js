@@ -48,6 +48,14 @@ export default {
       return handleContact(request, env, origin);
     }
 
+    if (request.method === "POST" && url.pathname === "/api/register") {
+      return handleRegistration(request, env, origin);
+    }
+
+    if (request.method === "GET" && url.pathname === "/api/registrations.csv") {
+      return exportRegistrations(url, env);
+    }
+
     const response = await env.ASSETS.fetch(request);
 
     // Legacy URLs (old /Services/*.html site, *.html article URLs, mixed-case
@@ -259,4 +267,87 @@ function corsResponse(body, status, requestOrigin) {
   };
 
   return new Response(body, { status, headers });
+}
+
+
+/* ---- Event registrations (Cloudflare KV binding: REGISTRATIONS) ----
+ * POST /api/register             stores one registration (from /register/csv-training-december-2026/)
+ * GET  /api/registrations.csv?event=csv-training-december-2026&token=SECRET
+ *                                 downloads all registrations as CSV; SECRET is the
+ *                                 REGISTRATIONS_TOKEN secret set in the Cloudflare dashboard.
+ *      add &delete=<id> to remove one entry (e.g. a test). */
+const REG_EVENTS = new Set(["csv-training-december-2026"]);
+const REG_FIELDS = ["id", "submitted_at", "name", "company", "job", "email", "phone", "participants", "pricing", "price_each_jod", "total_jod", "notes"];
+
+async function handleRegistration(request, env, origin) {
+  if (!ALLOWED_ORIGINS.includes(origin)) {
+    return corsResponse(JSON.stringify({ ok: false, error: "Forbidden" }), 403, origin);
+  }
+  if (!env.REGISTRATIONS) {
+    return corsResponse(JSON.stringify({ ok: false, error: "Storage not configured" }), 503, origin);
+  }
+  let b;
+  try { b = await request.json(); } catch { return corsResponse(JSON.stringify({ ok: false, error: "Invalid JSON" }), 400, origin); }
+  if (b.website) return corsResponse(JSON.stringify({ ok: true }), 200, origin);
+
+  const event = REG_EVENTS.has(b.event) ? b.event : "csv-training-december-2026";
+  const t = (v, n) => String(v ?? "").trim().slice(0, n);
+  const rec = {
+    name: t(b.name, 120), company: t(b.company, 160), job: t(b.job, 120), email: t(b.email, 254),
+    phone: t(b.phone, 40), participants: Math.min(10, Math.max(1, parseInt(b.participants, 10) || 1)),
+    pricing: t(b.pricing, 60), price_each_jod: Number(b.price_each_jod) || 0, total_jod: Number(b.total_jod) || 0,
+    notes: t(b.notes, 2000),
+  };
+  if (!rec.name || !rec.company || !rec.job || !rec.phone || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(rec.email)) {
+    return corsResponse(JSON.stringify({ ok: false, error: "Please check the required fields." }), 400, origin);
+  }
+  const now = new Date();
+  rec.submitted_at = now.toISOString();
+  rec.id = now.getTime().toString(36) + "-" + crypto.randomUUID().slice(0, 8);
+  await env.REGISTRATIONS.put(`reg:${event}:${rec.id}`, JSON.stringify(rec));
+  return corsResponse(JSON.stringify({ ok: true }), 200, origin);
+}
+
+async function exportRegistrations(url, env) {
+  const token = url.searchParams.get("token") || "";
+  const plain = (body, status) => new Response(body, { status, headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "no-store", "X-Robots-Tag": "noindex" } });
+  if (!env.REGISTRATIONS || !env.REGISTRATIONS_TOKEN) return plain("Registrations storage is not configured.", 503);
+  if (token.length < 16 || !timingSafeEqual(token, env.REGISTRATIONS_TOKEN)) return plain("Not authorised.", 403);
+  const event = REG_EVENTS.has(url.searchParams.get("event")) ? url.searchParams.get("event") : "csv-training-december-2026";
+
+  const del = url.searchParams.get("delete");
+  if (del) {
+    await env.REGISTRATIONS.delete(`reg:${event}:${del.replace(/[^a-z0-9-]/gi, "")}`);
+    return plain(`Deleted ${del}`, 200);
+  }
+
+  const rows = [];
+  let cursor;
+  do {
+    const page = await env.REGISTRATIONS.list({ prefix: `reg:${event}:`, cursor });
+    const vals = await Promise.all(page.keys.map(k => env.REGISTRATIONS.get(k.name, "json")));
+    vals.forEach(v => v && rows.push(v));
+    cursor = page.list_complete ? undefined : page.cursor;
+  } while (cursor);
+  rows.sort((a, b) => String(a.submitted_at).localeCompare(String(b.submitted_at)));
+
+  const cell = v => {
+    let s = String(v ?? "");
+    // stop spreadsheet formula injection; plain phone numbers like +962 7X keep their sign
+    if (/^[=@\t\r]/.test(s) || (/^[+\-]/.test(s) && /[^0-9\s()+\-]/.test(s))) s = "'" + s;
+    return /[",\r\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
+  };
+  const csv = "\ufeff" + [REG_FIELDS.join(","), ...rows.map(r => REG_FIELDS.map(f => cell(r[f])).join(","))].join("\r\n") + "\r\n";
+  return new Response(csv, { status: 200, headers: {
+    "Content-Type": "text/csv; charset=utf-8",
+    "Content-Disposition": `attachment; filename="${event}-registrations.csv"`,
+    "Cache-Control": "no-store", "X-Robots-Tag": "noindex",
+  } });
+}
+
+function timingSafeEqual(a, b) {
+  if (a.length !== b.length) return false;
+  let r = 0;
+  for (let i = 0; i < a.length; i++) r |= a.charCodeAt(i) ^ b.charCodeAt(i);
+  return r === 0;
 }
