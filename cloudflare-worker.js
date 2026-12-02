@@ -52,6 +52,10 @@ export default {
       return handleRegistration(request, env, origin);
     }
 
+    if (request.method === "GET" && url.pathname === "/api/seats") {
+      return seatsResponse(url, env);
+    }
+
     if (request.method === "GET" && url.pathname === "/api/registrations.csv") {
       return exportRegistrations(url, env);
     }
@@ -277,6 +281,7 @@ function corsResponse(body, status, requestOrigin) {
  *                                 REGISTRATIONS_TOKEN secret set in the Cloudflare dashboard.
  *      add &delete=<id> to remove one entry (e.g. a test). */
 const REG_EVENTS = new Set(["csv-training-december-2026"]);
+const REG_CAPACITY = { "csv-training-december-2026": 20 };
 // SHA-256 of the export key (the key itself is never stored in the code). A REGISTRATIONS_TOKEN
 // secret set in the Cloudflare dashboard, if present, takes precedence.
 const REG_TOKEN_SHA256 = "dc4e6f8439b15b68c56ac52462c13899e54133f8596ce528190cc14f69b079ed";
@@ -303,6 +308,14 @@ async function handleRegistration(request, env, origin) {
   };
   if (!rec.name || !rec.company || !rec.job || !rec.phone || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(rec.email)) {
     return corsResponse(JSON.stringify({ ok: false, error: "Please check the required fields." }), 400, origin);
+  }
+  const capacity = REG_CAPACITY[event];
+  if (capacity) {
+    const taken = await seatsTaken(env, event);
+    const remaining = Math.max(0, capacity - taken);
+    if (rec.participants > remaining) {
+      return corsResponse(JSON.stringify({ ok: false, error: "full", remaining }), 409, origin);
+    }
   }
   const now = new Date();
   rec.submitted_at = now.toISOString();
@@ -334,14 +347,7 @@ async function exportRegistrations(url, env) {
     return plain(`Deleted ${del}`, 200);
   }
 
-  const rows = [];
-  let cursor;
-  do {
-    const page = await env.REGISTRATIONS.list({ prefix: `reg:${event}:`, cursor });
-    const vals = await Promise.all(page.keys.map(k => env.REGISTRATIONS.get(k.name, "json")));
-    vals.forEach(v => v && rows.push(v));
-    cursor = page.list_complete ? undefined : page.cursor;
-  } while (cursor);
+  const rows = await readRegistrations(env, event);
   rows.sort((a, b) => String(a.submitted_at).localeCompare(String(b.submitted_at)));
 
   const cell = v => {
@@ -363,4 +369,31 @@ function timingSafeEqual(a, b) {
   let r = 0;
   for (let i = 0; i < a.length; i++) r |= a.charCodeAt(i) ^ b.charCodeAt(i);
   return r === 0;
+}
+
+
+async function readRegistrations(env, event) {
+  const rows = [];
+  let cursor;
+  do {
+    const page = await env.REGISTRATIONS.list({ prefix: `reg:${event}:`, cursor });
+    const vals = await Promise.all(page.keys.map(k => env.REGISTRATIONS.get(k.name, "json")));
+    vals.forEach(v => v && rows.push(v));
+    cursor = page.list_complete ? undefined : page.cursor;
+  } while (cursor);
+  return rows;
+}
+
+async function seatsTaken(env, event) {
+  const rows = await readRegistrations(env, event);
+  return rows.reduce((n, r) => n + (Number(r.participants) || 0), 0);
+}
+
+async function seatsResponse(url, env) {
+  const event = REG_EVENTS.has(url.searchParams.get("event")) ? url.searchParams.get("event") : "csv-training-december-2026";
+  const capacity = REG_CAPACITY[event] || null;
+  const headers = { "Content-Type": "application/json", "Cache-Control": "no-store", "X-Robots-Tag": "noindex" };
+  if (!env.REGISTRATIONS || !capacity) return new Response(JSON.stringify({ ok: false }), { status: 503, headers });
+  const taken = await seatsTaken(env, event);
+  return new Response(JSON.stringify({ ok: true, capacity, remaining: Math.max(0, capacity - taken) }), { status: 200, headers });
 }

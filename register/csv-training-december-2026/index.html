@@ -138,7 +138,7 @@ footer h2{margin:0 0 12px;font-size:1.3rem}
     </div>
     <p class="group" id="tk-group">Group discount: 10% off for 2 participants, 15% off for 3 or more (not combined with the early-bird price).</p>
     <a class="btn" href="#register">Register now</a>
-    <p class="seats">Limited to 20 participants.</p>
+    <p class="seats" id="seats-left">Limited to 20 participants.</p>
   </div>
 </div></section>
 
@@ -190,6 +190,7 @@ footer h2{margin:0 0 12px;font-size:1.3rem}
       </form>
       <div class="done" id="done" role="status"><div class="ok" aria-hidden="true">✓</div><p>Thank you, we will contact you within 24 hours to confirm your seat and payment details.</p></div>
       <div class="closed" id="closed">Registration for this training has closed. Contact us for upcoming CSV training dates.</div>
+      <div class="closed" id="full">This training is fully booked. To join the waiting list or ask about the next date, contact us on WhatsApp +962 79 856 5807 or email mohammad.awawdeh@pharpro.co.</div>
     </div>
     <aside class="side">
       <h3>Pricing at a glance</h3>
@@ -231,7 +232,8 @@ footer h2{margin:0 0 12px;font-size:1.3rem}
   }
 
   const sel = $("n");
-  sel.innerHTML = Array.from({length: 10}, (_, i) => `<option value="${i + 1}">${i + 1}</option>`).join("");
+  const fillSel = max => { const cur = +sel.value || 1; sel.innerHTML = Array.from({length: max}, (_, i) => `<option value="${i + 1}">${i + 1}</option>`).join(""); sel.value = String(Math.min(cur, max)); };
+  fillSel(10);
   function renderQuote() {
     const n = +sel.value || 1, q = quote(n);
     $("q-l").textContent = n > 1 ? `${q.label}: total for ${n} participants` : q.label;
@@ -258,6 +260,13 @@ footer h2{margin:0 0 12px;font-size:1.3rem}
     }
     if (now >= CLOSE) { $("reg").hidden = true; $("closed").style.display = "block"; }
   }
+  function showFull() { $("reg").hidden = true; $("full").style.display = "block"; $("seats-left").textContent = "Fully booked."; }
+  function applySeats(rem) {
+    if (rem <= 0) return showFull();
+    fillSel(Math.min(10, rem)); renderQuote();
+    if (rem <= 10) $("seats-left").textContent = rem === 1 ? "Only 1 seat left." : `Only ${rem} of 20 seats left.`;
+  }
+  fetch("/api/seats?event=csv-training-december-2026", {cache: "no-store"}).then(r => r.ok ? r.json() : null).then(d => { if (d && d.ok) applySeats(d.remaining); }).catch(() => {});
   let wasEarly = early();
   renderTicket(); renderQuote();
   setInterval(() => { renderTicket(); if (wasEarly !== early()) { wasEarly = early(); renderQuote(); } }, 1000);
@@ -270,6 +279,7 @@ footer h2{margin:0 0 12px;font-size:1.3rem}
   }
 
   const form = $("reg");
+  const FAIL_MSG = $("fail").textContent;
   const checks = {name: v => v.trim().length > 1, company: v => v.trim().length > 1, job: v => v.trim().length > 1, email: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()), phone: v => v.replace(/\D/g, "").length >= 7};
   function valid() {
     let ok = true, first = null;
@@ -287,6 +297,7 @@ footer h2{margin:0 0 12px;font-size:1.3rem}
   form.addEventListener("submit", async e => {
     e.preventDefault();
     $("fail").style.display = "none";
+    $("fail").textContent = FAIL_MSG;
     if (!valid()) return;
     const n = +sel.value, q = quote(n), btn = $("submit");
     const data = {
@@ -299,7 +310,14 @@ footer h2{margin:0 0 12px;font-size:1.3rem}
     let stored = false, mailed = false;
     try {
       const r = await fetch("/api/register", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(data)});
-      stored = r.ok && (await r.json()).ok === true;
+      const j = await r.json().catch(() => ({}));
+      if (r.status === 409 && j.error === "full") {
+        btn.disabled = false; btn.textContent = "Register now";
+        if (j.remaining > 0) { applySeats(j.remaining); $("fail").textContent = `Only ${j.remaining} seat${j.remaining === 1 ? "" : "s"} left. Please reduce the number of participants.`; $("fail").style.display = "block"; }
+        else showFull();
+        return;
+      }
+      stored = r.ok && j.ok === true;
     } catch (err) {}
     try {
       const fd = new FormData();
