@@ -7,7 +7,14 @@
   "use strict";
   var PRODUCTS = {
     csv_sop_kit: { name: "Computerized System Validation SOP Starter Kit (URS & Risk SOPs)", value: 1199, page: "/resources/csv-sop-kit/" },
-    maco_calculator: { name: "Cleaning Validation MACO Calculator (Excel)", value: 79, page: "/resources/maco-calculator/" }
+    maco_calculator: { name: "Cleaning Validation MACO Calculator (Excel)", value: 79, page: "/resources/maco-calculator/" },
+    sop_user_requirements_specification: { name: "SOP-VA-005 User Requirements Specification (CSURS) SOP (Word template)", value: 250, page: "/resources/csv-sop-kit/user-requirements-specification/" },
+    sop_traceability_matrix: { name: "SOP-VA-006 Traceability Matrix (CSTM) SOP (Word template)", value: 250, page: "/resources/csv-sop-kit/traceability-matrix/" },
+    sop_gxp_determination: { name: "SOP-VA-008 GxP Determination SOP (Word template)", value: 250, page: "/resources/csv-sop-kit/gxp-determination/" },
+    sop_impact_assessment: { name: "SOP-VA-009 Impact Assessment SOP (Word template)", value: 250, page: "/resources/csv-sop-kit/impact-assessment/" },
+    sop_gamp_categorization: { name: "SOP-VA-010 GAMP 5 Categorization SOP (Word template)", value: 250, page: "/resources/csv-sop-kit/gamp-categorization/" },
+    sop_functional_risk_assessment: { name: "SOP-VA-011 Functional Risk Assessment SOP (Word template)", value: 250, page: "/resources/csv-sop-kit/functional-risk-assessment/" },
+    sop_supplier_risk_assessment: { name: "SOP-VA-012 Supplier Risk Assessment and Audit SOP (Word template)", value: 250, page: "/resources/csv-sop-kit/supplier-risk-assessment/" }
   };
   var q = new URLSearchParams(window.location.search);
   var id = q.get("product");
