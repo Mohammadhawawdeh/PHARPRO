@@ -6,13 +6,13 @@
 (function () {
   "use strict";
   var CHECKOUT = {
-    "user-requirements-specification": "",
-    "traceability-matrix": "",
-    "gxp-determination": "",
-    "impact-assessment": "",
-    "gamp-categorization": "",
-    "functional-risk-assessment": "",
-    "supplier-risk-assessment": ""
+    "user-requirements-specification": "https://buy.polar.sh/polar_cl_dOsIcj1S08KHsfVU6kJqzxjXCIeaVZO3eHmT74T5xan",
+    "traceability-matrix": "https://buy.polar.sh/polar_cl_53XPT42841iNPlclcoiltjB6LeMmNNrqPeoRI3PGYq8",
+    "gxp-determination": "https://buy.polar.sh/polar_cl_om629wLPXadzeoC3NDoJSaP3dHRDK1b2cOIkX4EcFO7",
+    "impact-assessment": "https://buy.polar.sh/polar_cl_IZkG9GEZVNHH4tIHtCZpYNGj96osKDMt2l68d2ZCrNz",
+    "gamp-categorization": "https://buy.polar.sh/polar_cl_JDFL24XPEzki60M8LG3I0R7TYgA40ARhTrvbL3tjILV",
+    "functional-risk-assessment": "https://buy.polar.sh/polar_cl_9kiz6ojUeG8ep35u4uM6Led5BSpR2JSzSu5GL3NqiUF",
+    "supplier-risk-assessment": "https://buy.polar.sh/polar_cl_B68dmttkViHKx0YMj5O04JyCJZF2VPhypfmKW3MGUAw"
   };
   var slug = document.body.getAttribute("data-sop") || "";
   var url = CHECKOUT[slug] || "";
