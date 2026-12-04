@@ -107,10 +107,17 @@ app.get(["/services/digital", "/services/digital/"], (req, res) => {
 const PERMANENT_REDIRECTS = new Map([
   ["/insights/capa-management-pharmaceutical", "/insights/capa-management-pharma-guide/"],
   ["/insights/inspection-readiness-guide", "/insights/pharmaceutical-inspection-readiness/"],
-  ["/insights/gmp-training-july-2026", "/insights/gmp-training-september-2026/"],
-  ["/insights/csv-training-august-2026", "/insights/csv-training-rescheduled-september-2026/"],
+  // Past training announcements (removed Dec 2026)
+  ["/insights/gmp-training-july-2026", "/services/training/"],
+  ["/insights/csv-training-august-2026", "/services/training/csv/"],
   ["/insights/csv-training-pharma-june-2026", "/services/training/csv/"],
   ["/register/gmp-training-july-2026", "/services/training/"],
+  ["/thank-you/gmp-training-july-2026", "/services/training/"],
+  ["/google-ads-gmp-july-2026.html", "/services/training/"],
+  ["/insights/gmp-training-september-2026", "/services/training/"],
+  ["/insights/gmp-training-september-2026/ar", "/services/training/ar/"],
+  ["/insights/csv-training-rescheduled-september-2026", "/services/training/csv/"],
+  ["/insights/csv-training-rescheduled-september-2026/ar", "/services/training/ar/"],
   ["/insights/pharpro-dvs-saves-528-hours-ai-validation", "/services/dvs/pricing-roi/"],
   ["/insights/pharpro-dvs-demo-booking", "/services/dvs/#dvs-demo"],
 ]);
@@ -180,16 +187,8 @@ app.get(["/resources/compliance-checklist", "/resources/compliance-checklist/"],
 });
 
 // Registration pages
-app.get(["/register/gmp-training-july-2026", "/register/gmp-training-july-2026/"], (req, res) => {
-  res.setHeader("Cache-Control", "no-cache, must-revalidate");
-  res.sendFile(path.join(__dirname, "register", "gmp-training-july-2026", "index.html"));
-});
 
 // Thank-you / confirmation page
-app.get(["/thank-you/gmp-training-july-2026", "/thank-you/gmp-training-july-2026/"], (req, res) => {
-  res.setHeader("Cache-Control", "no-cache, must-revalidate");
-  res.sendFile(path.join(__dirname, "thank-you", "gmp-training-july-2026", "index.html"));
-});
 
 // Search
 app.get(["/search", "/search/"], (req, res) => {
@@ -219,16 +218,11 @@ app.get(["/insights/ar", "/insights/ar/"], (req, res) => {
 // Insights article pages
 const INSIGHT_SLUGS = [
   "pharpro-latest-news-june-2026",
-  "gmp-training-july-2026",
-  "gmp-training-september-2026",
-  "csv-training-rescheduled-september-2026",
   "drug-registration-jordan-mena-partnership",
   "medicine-marketing-jordan-partnership",
   "pharpro-dvs-saves-528-hours-ai-validation",
   "digitalization-digital-validation-software-pharma",
   "gsdp-good-storage-distribution-practice",
-  "csv-training-pharma-june-2026",
-  "csv-training-august-2026",
   "pharpro-dvs-demo-booking",
   "software-csv-gap-assessment",
   "21-cfr-part-11-audit-trail-requirements",

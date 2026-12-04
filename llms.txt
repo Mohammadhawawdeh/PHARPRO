@@ -247,8 +247,6 @@ PHARPRO publishes practical pharmaceutical compliance articles at https://pharpr
 - [Drug Registration Services in Jordan & MENA](https://pharpro.co/insights/drug-registration-jordan-mena-partnership/): Partner services supporting pharmaceutical registration, dossier preparation, submissions, deficiency responses and lifecycle maintenance in MENA.
 - [Pharmaceutical Marketing Services in Jordan](https://pharpro.co/insights/medicine-marketing-jordan-partnership/): Partner services supporting compliant pharmaceutical market entry, brand positioning, HCP engagement and commercial execution in Jordan.
 - [PHARPRO June 2026 Company Update](https://pharpro.co/insights/pharpro-latest-news-june-2026/): DVS-PQR launch, GAMP 5 validation work, thermal-mapping training in Pakistan and regional client activity.
-- [GMP Training - 7-8 October 2026](https://pharpro.co/insights/gmp-training-september-2026/): Two-day GMP training covering quality systems, data integrity, qualification, validation, deviations, CAPA and inspection readiness. Online and in Amman.
-- [CSV Training - 27-28 October 2026](https://pharpro.co/insights/csv-training-rescheduled-september-2026/): Two-day CSV training covering GAMP 5, risk assessment, URS, IQ/OQ/PQ, ALCOA+, FDA Part 11 and EU GMP Annex 11. Online and in Amman.
 
 Full, always-current article index: https://pharpro.co/insights/
 
@@ -279,7 +277,6 @@ PHARPRO's full service catalogue, key insight articles, case studies and contact
 - [إتمام مشروع موازنة الهواء ومعدلات التغيّر في دمشق](https://pharpro.co/insights/air-balance-air-change-project-damascus-syria/ar/)
 - [إتمام موازنة هواء الغرف النظيفة في دمشق](https://pharpro.co/insights/clean-room-air-balance-damascus-syria/ar/)
 - [التحقق من أنظمة SaaS السحابية دوائياً](https://pharpro.co/insights/csv-saas-cloud-pharma/ar/)
-- [تدريب التحقق من CSV - تأجّل إلى 27 و28 أكتوبر](https://pharpro.co/insights/csv-training-rescheduled-september-2026/ar/)
 - [متطلبات سلامة البيانات في GMP](https://pharpro.co/insights/data-integrity-gmp-requirements/ar/)
 - [سلامة البيانات في التصنيع الدوائي](https://pharpro.co/insights/data-integrity-pharmaceutical-manufacturing/ar/)
 - [التحول الرقمي وبرامج التحقق الرقمي للصناعة الدوائية](https://pharpro.co/insights/digitalization-digital-validation-software-pharma/ar/)
@@ -294,7 +291,6 @@ PHARPRO's full service catalogue, key insight articles, case studies and contact
 - [الطبعة الثانية من GAMP 5: التغييرات الرئيسية لـCSV](https://pharpro.co/insights/gamp5-second-edition-csv-changes/ar/)
 - [ما هو تقييم الفجوات في GMP؟ دليل شامل](https://pharpro.co/insights/gmp-gap-assessment-guide/ar/)
 - [سجلات تدريب GMP وجاهزية التدقيق](https://pharpro.co/insights/gmp-training-records-compliance/ar/)
-- [تدريب GMP - 7 و8 أكتوبر 2026](https://pharpro.co/insights/gmp-training-september-2026/ar/)
 - [GSDP: ممارسات التخزين والتوزيع الجيدة](https://pharpro.co/insights/gsdp-good-storage-distribution-practice/ar/)
 - [كيفية كتابة مواصفات متطلبات المستخدم (URS) لنظام حاسوبي](https://pharpro.co/insights/how-to-write-urs-computerised-system/ar/)
 - [تحقق HVAC وتأهيل الغرف النظيفة الدوائية](https://pharpro.co/insights/hvac-validation-pharmaceutical/ar/)

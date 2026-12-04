@@ -7,7 +7,7 @@ function fill(){var f=document.querySelectorAll('form[action*="web3forms"],form#
 /* December CSV training banner (until registration closes). */
 !function(){"use strict";var END=Date.parse("2026-12-16T09:00:00+03:00"),EB=Date.parse("2026-12-10T23:59:59+03:00"),now=Date.now(),p=location.pathname;
 if(now>END||/^\/register\//.test(p)||/^\/thank-you\//.test(p))return;try{if(localStorage.getItem("pp_csvdec_bar")==="x")return}catch(e){}
-function show(){if(document.getElementById("pp-train-bar")||!document.body)return;var ar=(document.documentElement.lang||"").toLowerCase().indexOf("ar")===0,eb=now<EB,
+function show(){if(document.getElementById("pp-train-bar")||!document.body)return;var _ab=document.getElementById("ann-bar");if(_ab&&/16–17 (December|ديسمبر)/.test(_ab.textContent))return;var ar=(document.documentElement.lang||"").toLowerCase().indexOf("ar")===0,eb=now<EB,
 t=ar?(eb?"تدريب التحقق من الأنظمة المحوسبة CSV · 16–17 ديسمبر · عمّان · سعر التسجيل المبكر 250 دينار حتى 10 ديسمبر":"تدريب التحقق من الأنظمة المحوسبة CSV · 16–17 ديسمبر · عمّان · المقاعد محدودة (20 مقعداً)"):(eb?"CSV Validation Training · 16–17 Dec · Amman · Early-bird 250 JOD until 10 Dec":"CSV Validation Training · 16–17 Dec · Amman · Only 20 seats"),
 c=ar?"سجّل الآن":"Register now",d=document.createElement("div");d.id="pp-train-bar";d.setAttribute("role","region");d.setAttribute("aria-label",ar?"إعلان تدريب":"Training announcement");
 d.style.cssText="position:relative;z-index:2147482999;background:#b12c4b;color:#fff;font:600 .86rem/1.4 Inter,Arial,sans-serif;padding:9px 44px 9px 16px;text-align:center;direction:"+(ar?"rtl":"ltr");

@@ -46,6 +46,12 @@ function localTargetExists(urlPath) {
 }
 
 const redirectSources = new Set([
+  '/insights/csv-training-rescheduled-september-2026/ar/',
+  '/insights/csv-training-rescheduled-september-2026/',
+  '/insights/gmp-training-september-2026/ar/',
+  '/insights/gmp-training-september-2026/',
+  '/google-ads-gmp-july-2026.html',
+  '/thank-you/gmp-training-july-2026/',
   '/services/digital/',
   '/insights/capa-management-pharmaceutical/',
   '/insights/inspection-readiness-guide/',
