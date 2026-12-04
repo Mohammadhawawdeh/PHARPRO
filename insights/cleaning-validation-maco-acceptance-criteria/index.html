@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="format-detection" content="telephone=no, address=no" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MACO Calculation &amp; Cleaning Validation Limits | PHARPRO</title>
-  <meta name="description" content="How to calculate MACO for cleaning validation using HBEL/PDE and the 10 ppm criterion, set swab and rinse limits, and justify acceptance criteria." />
+  <title>MACO Calculation: Formula, Example and HBEL Limits | PHARPRO</title>
+  <meta name="description" content="MACO formula and worked steps for cleaning validation: HBEL/PDE, 1/1000 dose and 10 ppm methods, surface, swab and rinse limits and worst-case product selection." />
   <meta name="keywords" content="cleaning validation pharmaceutical, maco calculation, cleaning validation acceptance criteria, pharmaceutical cleaning validation guide, maco pharmaceutical, swab sampling cleaning validation, PHARPRO" />
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
   <link rel="canonical" href="https://pharpro.co/insights/cleaning-validation-maco-acceptance-criteria/" />
@@ -16,8 +16,8 @@
   <meta name="author" content="Mohammad Awawdeh, PHARPRO Consultation Company" />
   <meta property="og:type" content="article" />
   <meta property="og:url" content="https://pharpro.co/insights/cleaning-validation-maco-acceptance-criteria/" />
-  <meta property="og:title" content="MACO Calculation &amp; Cleaning Validation Limits | PHARPRO" />
-  <meta property="og:description" content="How to calculate MACO for cleaning validation using HBEL/PDE and the 10 ppm criterion, set swab and rinse limits, and justify acceptance criteria." />
+  <meta property="og:title" content="MACO Calculation: Formula, Example and HBEL Limits | PHARPRO" />
+  <meta property="og:description" content="MACO formula and worked steps for cleaning validation: HBEL/PDE, 1/1000 dose and 10 ppm methods, surface, swab and rinse limits and worst-case product selection." />
   <meta property="og:image" content="https://pharpro.co/images/og-training.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -29,8 +29,8 @@
   <meta property="article:author" content="Mohammad Awawdeh" />
   <meta property="article:section" content="Cleaning Validation" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="MACO Calculation &amp; Cleaning Validation Limits | PHARPRO" />
-  <meta name="twitter:description" content="How to calculate MACO for cleaning validation using HBEL/PDE and the 10 ppm criterion, set swab and rinse limits, and justify acceptance criteria." />
+  <meta name="twitter:title" content="MACO Calculation: Formula, Example and HBEL Limits | PHARPRO" />
+  <meta name="twitter:description" content="MACO formula and worked steps for cleaning validation: HBEL/PDE, 1/1000 dose and 10 ppm methods, surface, swab and rinse limits and worst-case product selection." />
   <meta name="twitter:image" content="https://pharpro.co/images/og-training.png" />
   <meta name="twitter:site" content="@pharprocc" />
   <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png" />
@@ -45,109 +45,107 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "BlogPosting",
-      "@id": "https://pharpro.co/insights/cleaning-validation-maco-acceptance-criteria/#article",
-      "headline": "Cleaning Validation Acceptance Criteria: MACO and Carryover Limits Explained",
-      "description": "A practical guide to setting cleaning validation acceptance criteria  -  how to calculate MACO, apply the 10 ppm and 0.1% dose limits, and choose between rinse and swab sampling methods.",
-      "datePublished": "2026-05-18",
-      "dateModified": "2026-06-10",
-      "author": {
-        "@type": "Person",
-        "@id": "https://pharpro.co/about/mohammad-awawdeh/#person",
-        "name": "Mohammad Awawdeh",
-        "jobTitle": "Pharmaceutical Compliance Consultant",
-        "worksFor": {
-          "@id": "https://pharpro.co/#organization"
-        }
-      },
-      "publisher": {
-        "@id": "https://pharpro.co/#organization",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://pharpro.co/images/apple-touch-icon.png",
-          "width": 180,
-          "height": 180
-        }
-      },
-      "image": {
-        "@type": "ImageObject",
-        "url": "https://pharpro.co/images/og-training.png",
-        "width": 1200,
-        "height": 630
-      },
-      "mainEntityOfPage": {
-        "@id": "https://pharpro.co/insights/cleaning-validation-maco-acceptance-criteria/#webpage"
-      },
-      "articleSection": "Cleaning Validation",
-      "keywords": [
-        "Cleaning Validation",
-        "MACO",
-        "EU GMP Annex 15",
-        "HBEL",
-        "Swab Sampling",
-        "Pharmaceutical Manufacturing"
-      ],
-      "inLanguage": "en",
-      "url": "https://pharpro.co/insights/cleaning-validation-maco-acceptance-criteria/",
-      "mentions": [
-        {
-          "@type": "Service",
-          "@id": "https://pharpro.co/services/qa/",
-          "name": "Pharmaceutical Quality Assurance (QA) Consulting",
-          "url": "https://pharpro.co/services/qa/",
-          "provider": {
-            "@id": "https://pharpro.co/#organization"
-          }
-        }
-      ],
-      "wordCount": 995
-    },
-    {
-      "@type": "WebPage",
-      "@id": "https://pharpro.co/insights/cleaning-validation-maco-acceptance-criteria/#webpage",
-      "url": "https://pharpro.co/insights/cleaning-validation-maco-acceptance-criteria/",
-      "name": "Cleaning Validation Acceptance Criteria: MACO and Carryover Limits Explained | PHARPRO",
-      "isPartOf": {
-        "@id": "https://pharpro.co/#website"
-      },
-      "inLanguage": "en",
-      "datePublished": "2026-05-18",
-      "dateModified": "2026-06-10",
-      "relatedLink": [
-        "https://pharpro.co/services/qa/"
-      ]
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://pharpro.co/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Insights",
-          "item": "https://pharpro.co/insights/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Cleaning Validation Acceptance Criteria: MACO and Carryover Limits Explained",
-          "item": "https://pharpro.co/insights/cleaning-validation-maco-acceptance-criteria/"
-        }
-      ]
+  <script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BlogPosting",
+   "@id": "https://pharpro.co/insights/cleaning-validation-maco-acceptance-criteria/#article",
+   "headline": "Cleaning Validation Acceptance Criteria: MACO and Carryover Limits Explained",
+   "description": "A practical guide to setting cleaning validation acceptance criteria  -  how to calculate MACO, apply the 10 ppm and 0.1% dose limits, and choose between rinse and swab sampling methods.",
+   "datePublished": "2026-05-18",
+   "dateModified": "2026-12-04",
+   "author": {
+    "@type": "Person",
+    "@id": "https://pharpro.co/about/mohammad-awawdeh/#person",
+    "name": "Mohammad Awawdeh",
+    "jobTitle": "Pharmaceutical Compliance Consultant",
+    "worksFor": {
+     "@id": "https://pharpro.co/#organization"
     }
-  ]
-}
-</script>
+   },
+   "publisher": {
+    "@id": "https://pharpro.co/#organization",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://pharpro.co/images/apple-touch-icon.png",
+     "width": 180,
+     "height": 180
+    }
+   },
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://pharpro.co/images/og-training.png",
+    "width": 1200,
+    "height": 630
+   },
+   "mainEntityOfPage": {
+    "@id": "https://pharpro.co/insights/cleaning-validation-maco-acceptance-criteria/#webpage"
+   },
+   "articleSection": "Cleaning Validation",
+   "keywords": [
+    "Cleaning Validation",
+    "MACO",
+    "EU GMP Annex 15",
+    "HBEL",
+    "Swab Sampling",
+    "Pharmaceutical Manufacturing"
+   ],
+   "inLanguage": "en",
+   "url": "https://pharpro.co/insights/cleaning-validation-maco-acceptance-criteria/",
+   "mentions": [
+    {
+     "@type": "Service",
+     "@id": "https://pharpro.co/services/qa/",
+     "name": "Pharmaceutical Quality Assurance (QA) Consulting",
+     "url": "https://pharpro.co/services/qa/",
+     "provider": {
+      "@id": "https://pharpro.co/#organization"
+     }
+    }
+   ],
+   "wordCount": 995
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://pharpro.co/insights/cleaning-validation-maco-acceptance-criteria/#webpage",
+   "url": "https://pharpro.co/insights/cleaning-validation-maco-acceptance-criteria/",
+   "name": "Cleaning Validation Acceptance Criteria: MACO and Carryover Limits Explained | PHARPRO",
+   "isPartOf": {
+    "@id": "https://pharpro.co/#website"
+   },
+   "inLanguage": "en",
+   "datePublished": "2026-05-18",
+   "dateModified": "2026-12-04",
+   "relatedLink": [
+    "https://pharpro.co/services/qa/"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://pharpro.co/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Insights",
+     "item": "https://pharpro.co/insights/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Cleaning Validation Acceptance Criteria: MACO and Carryover Limits Explained",
+     "item": "https://pharpro.co/insights/cleaning-validation-maco-acceptance-criteria/"
+    }
+   ]
+  }
+ ]
+}</script>
   <style>:root{--burgundy:#B12C4B;--burgundy-dk:#8E1E3C;--navy:#233A5E;--navy-dk:#1A2B47;--ivory:#F5EEE8;--ink:#1E1E1E;--muted:#6B7A8D;--white:#FFFFFF;--border:#E8E0D8;--surface:#FAFAF8;--r-md:16px;--r-lg:24px;--shadow-sm:0 1px 4px rgba(35,58,94,.06),0 4px 12px rgba(35,58,94,.04);--shadow-md:0 2px 8px rgba(35,58,94,.06),0 8px 32px rgba(35,58,94,.09);--container:1040px;--t:0.2s ease}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-behavior:smooth;-webkit-font-smoothing:antialiased;overflow-x:hidden}
@@ -273,39 +271,37 @@ body.rtl .mob-nav{text-align:right}
 .nav-inner { direction: ltr !important;}
 </style>
 
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "@id": "https://pharpro.co/insights/cleaning-validation-maco-acceptance-criteria/#faqpage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What is MACO in pharmaceutical cleaning validation?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "MACO (Maximum Allowable Carryover) is the maximum quantity of a previous product's residue permitted on equipment surfaces without posing a risk to the next product manufactured. It is calculated using a dose-based or toxicity-based (HBEL/PDE) approach and directly sets the acceptance criteria for swab and rinse sampling in pharmaceutical cleaning validation studies."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the regulatory basis for cleaning validation in pharmaceutical manufacturing?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Cleaning validation requirements derive from FDA 21 CFR Part 211.67, EU GMP Annex 15, and ICH Q7 for API manufacturing. The EMA's 2014 guideline on health-based exposure limits introduced the HBEL/PDE approach, now the primary method for calculating MACO in multi-product facilities. WHO Technical Report 1010 also provides current cleaning validation guidance."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the difference between swab sampling and rinse sampling in cleaning validation?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Swab sampling physically wipes a defined surface area with a pre-moistened swab and analyses it for residue  -  the preferred method for direct contact surfaces and hard-to-clean areas such as joints, crevices, and welded connections. Rinse sampling collects and analyses the final rinse solvent  -  suitable for large or inaccessible surfaces but subject to dilution effects that may underestimate actual residue levels."
-      }
-    }
-  ]
-}
-</script>
+    <script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "@id": "https://pharpro.co/insights/cleaning-validation-maco-acceptance-criteria/#faqpage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "What is MACO in pharmaceutical cleaning validation?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "MACO (Maximum Allowable Carryover) is the maximum quantity of a previous product's residue permitted on equipment surfaces without posing a risk to the next product manufactured. It is calculated using a dose-based or toxicity-based (HBEL/PDE) approach and directly sets the acceptance criteria for swab and rinse sampling in pharmaceutical cleaning validation studies."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is the regulatory basis for cleaning validation in pharmaceutical manufacturing?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Cleaning validation requirements derive from FDA 21 CFR Part 211.67, EU GMP Annex 15, and ICH Q7 for API manufacturing. The EMA's 2014 guideline on health-based exposure limits introduced the HBEL/PDE approach, now the primary method for calculating MACO in multi-product facilities. WHO Technical Report 1010 also provides current cleaning validation guidance."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is the difference between swab sampling and rinse sampling in cleaning validation?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Swab sampling physically wipes a defined surface area with a pre-moistened swab and analyses it for residue  -  the preferred method for direct contact surfaces and hard-to-clean areas such as joints, crevices, and welded connections. Rinse sampling collects and analyses the final rinse solvent  -  suitable for large or inaccessible surfaces but subject to dilution effects that may underestimate actual residue levels."
+   }
+  }
+ ]
+}</script>
 
   <style>
   .art-related-services{margin:40px 0 32px;padding:28px 32px;background:linear-gradient(135deg,#f0f4f8 0%,#e8edf2 100%);border-radius:12px;border-left:4px solid #B12C4B}
@@ -319,8 +315,8 @@ body.rtl .mob-nav{text-align:right}
   .rs-link{font-size:.8rem;font-weight:600;color:#B12C4B;text-decoration:none}.rs-link:hover{text-decoration:underline}
   </style>
   <link rel="stylesheet" href="/css/seo-enhancements.css?v=1" />
-  <script src="/js/analytics.js?v=20261127-1" defer></script>
-</head>
+  <script src="/js/analytics.js?v=20261204-1" defer></script>
+<style id="pp-upg-css">.qa-box{background:#F5EEE8;border-left:4px solid #B12C4B;border-radius:12px;padding:18px 20px;margin:0 0 28px}.qa-box .qa-k{font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#B12C4B;margin-bottom:6px}.art-content .qa-box p{margin:0;color:#233A5E;line-height:1.7}.prod-card{display:flex;gap:16px;align-items:center;flex-wrap:wrap;background:#233A5E;color:#fff;border-radius:14px;padding:20px 22px;margin:30px 0}.prod-card .pc-t{flex:1 1 300px}.prod-card .pc-k{font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#F5C2CE;margin-bottom:4px}.art-content .prod-card strong{color:#fff;display:block;font-size:1.05rem;margin-bottom:4px}.art-content .prod-card p{color:rgba(255,255,255,.86);margin:0;font-size:.93rem;line-height:1.6}.art-content .prod-card a.pc-b{background:#B12C4B;color:#fff;border-radius:999px;padding:11px 18px;font-weight:800;text-decoration:none;white-space:nowrap}.art-content .prod-card a.pc-l{color:#fff;text-decoration:underline}.art-content table.pp-t{width:100%;border-collapse:collapse;margin:0 0 22px;font-size:.92rem}.art-content .pp-t th,.art-content .pp-t td{border:1px solid #E8E0D8;padding:9px 11px;text-align:left;vertical-align:top;line-height:1.55}.art-content .pp-t th{background:#F5EEE8;color:#233A5E}.art-content .pp-wrap{overflow-x:auto}</style></head>
 <body>
 <a href="#main-content" class="skip-link">Skip to main content</a>
 <nav class="nav" aria-label="Primary navigation">
@@ -401,7 +397,8 @@ body.rtl .mob-nav{text-align:right}
       <div>
         <!-- ENGLISH CONTENT -->
         <article class="art-content" aria-label="Article content in English">
-          <p>Cleaning validation is a regulatory requirement for any pharmaceutical manufacturing equipment that is shared between products or between batches of the same product. Its purpose is to demonstrate that your cleaning procedure reliably removes product residues, cleaning agents, and microbial contamination to levels that will not affect the safety, quality, or efficacy of the next product manufactured on that equipment.</p>
+          <div class="qa-box" data-pp="qa"><div class="qa-k">Quick answer</div><p>MACO (Maximum Allowable Carryover) is the largest amount of the previous product that may carry over into the next batch made on shared equipment. With the health-based method, <strong>MACO = PDE × MBS<sub>next</sub> ÷ MDD<sub>next</sub></strong>, where PDE is the permitted daily exposure of the previous product, MBS the minimum batch size of the next product and MDD its maximum daily dose. Where the 1/1000-dose and 10 ppm criteria are also used, take the lowest result. Divide MACO by the shared product-contact surface area to get the surface limit, then scale it by the swab area or rinse volume to get swab and rinse limits.</p></div>
+<p>Cleaning validation is a regulatory requirement for any pharmaceutical manufacturing equipment that is shared between products or between batches of the same product. Its purpose is to demonstrate that your cleaning procedure reliably removes product residues, cleaning agents, and microbial contamination to levels that will not affect the safety, quality, or efficacy of the next product manufactured on that equipment.</p>
           <p>The most technically demanding aspect of cleaning validation is establishing and justifying the acceptance criteria  -  the maximum allowable residue levels. This guide explains the regulatory basis for cleaning acceptance criteria, how to calculate MACO, and the practical considerations for choosing between rinse and swab sampling.</p>
 
           <h2 id="regulatory-basis">Regulatory Basis for Cleaning Validation</h2>
@@ -432,7 +429,8 @@ body.rtl .mob-nav{text-align:right}
           <p><strong>Limit (µg/cm²) = MACO / (BSA × SSA)</strong></p>
           <p>Where BSA is the batch size of the recipient product and SSA is the shared surface area of the equipment.</p>
 
-          <h2 id="sampling-methods">Rinse Sampling vs Swab Sampling</h2>
+          <aside class="prod-card" data-pp="card" aria-label="PHARPRO tool · Excel"><div class="pc-t"><div class="pc-k">PHARPRO tool · Excel</div><strong>MACO Calculator for Cleaning Validation (USD 79)</strong><p>Run the full MACO matrix for up to 20 products with HBEL/PDE, 1/1000 dose and 10 ppm methods, automatic worst case, and surface, swab and rinse limits, plus a verification sheet for spreadsheet validation.</p></div><a class="pc-b" href="/resources/maco-calculator/" onclick="window.pharproTrack&&pharproTrack('cta_click',{placement:'article_card',service:'maco_calculator'})">See the calculator →</a></aside>
+<h2 id="sampling-methods">Rinse Sampling vs Swab Sampling</h2>
           <p>The two primary sampling methods for cleaning validation are rinse sampling and swab sampling. Most cleaning validation programmes use both in combination:</p>
           <ul>
             <li><strong>Rinse sampling</strong>  -  collecting a final rinse sample from the equipment after cleaning and analysing it for residue. Advantages: samples the entire equipment surface; easy to perform. Disadvantages: dilution effect makes detection of low-level residues difficult; does not distinguish between surfaces that are easy vs. difficult to clean.</li>
