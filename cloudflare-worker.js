@@ -21,6 +21,13 @@ const PERMANENT_REDIRECTS = new Map([
   ["/insights/pharmaceutical-thermal-mapping-services/ar", "/services/temperature-mapping/ar/"],
 ]);
 
+// Short links used in social posts; 302 so they can point to the next event later.
+const TEMPORARY_REDIRECTS = new Map([
+  ["/register", "/register/csv-training-december-2026/"],
+  ["/maco", "/insights/cleaning-validation-maco-acceptance-criteria/"],
+  ["/sops", "/resources/csv-sop-kit/"],
+]);
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -38,6 +45,12 @@ export default {
       const destination = new URL(redirectTarget, `https://${CANONICAL_HOST}`);
       destination.search = url.search;
       return Response.redirect(destination.toString(), 301);
+    }
+    const tempTarget = TEMPORARY_REDIRECTS.get(routePath);
+    if (tempTarget) {
+      const destination = new URL(tempTarget, `https://${CANONICAL_HOST}`);
+      destination.search = url.search;
+      return Response.redirect(destination.toString(), 302);
     }
 
     if (request.method === "OPTIONS") {
