@@ -9,3 +9,12 @@
 - Links: full URL with utm_source=linkedin|facebook, utm_medium=social, utm_campaign=<topic>. Instagram captions use short links (pharpro.co/register, /maco, /sops or pharpro.co/insights) because links are not clickable there.
 - Style: series names "Pharma 30 Seconds Training" (practical tips) and "Pharma Real World Stories"; English on LinkedIn; English + short Arabic summary on Facebook and Instagram; 4–10 hashtags ending with #PHARPRO.
 - Rules: never mention competitors or Agon; no invented testimonials, client names, statistics or credentials; facts must match the site.
+
+## Weekly mix and formats (owner request, 4 Dec 2026)
+Each week: 1 carousel, 1 tip image, 1 product or training post; a short Reel every second week (on the product/training or tip slot). Pick the format that fits the content:
+- Tip image: tools/social_card.py (single 1080x1350 card).
+- Carousel: tools/social_carousel.py make(slug, slides) -> PNG slides + PDF. LinkedIn: one `document` asset (the PDF, with title and thumbnailUrl = slide 1 PNG). Facebook and Instagram: the PNG slides as several image assets (max 10).
+- Product or training post: tools/social_flyer.py flyer(...) in the style of the Dec 2026 CSV training flyer (navy hero, red price band, cards, chips, CTA box). Use images/social/assets/trainer-photo.jpg as `photo` for training posts. Only use `strike` for a real regular price (e.g. 300 JOD regular vs 250 JOD early bird), never for a "bought separately" comparison.
+- Existing website images (e.g. images/csv-sop-kit-preview.png, images/sops/<slug>.png, images/maco-calculator-summary.png) can be used when they fit; Instagram needs 4:5 to 1.91:1, so pad or crop to 1080x1350 first.
+- Reel: tools/social_reel.py render(scenes, out.mp4) (1080x1920, 30 fps, silent AAC track); see tools/examples_maco_reel.py. Instagram: metadata.instagram.type "reel", shouldShareToFeed true; Facebook: metadata.facebook.type "reel"; LinkedIn: plain video post.
+- Flyers supplied by the owner (e.g. images/social/csv-training-dec-2026-flyer.png) are used as-is on LinkedIn and Facebook; for Instagram split them into 4:5 slides.
