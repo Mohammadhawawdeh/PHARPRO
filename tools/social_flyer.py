@@ -67,7 +67,8 @@ def flyer(path, tag, title, accent, subtitle, facts, band, cards, chips, cta, fo
     y += 18; x = 56
     for lab, val in facts[:3]:
         fl, fv = font('m', 17), font('b', 23)
-        bw = max(d.textlength(val, font=fv), d.textlength(lab, font=fl)) + 30
+        lw = sum(d.textlength(ch, font=fl) + 1 for ch in lab.upper())  # matches spaced(..., sp=1)
+        bw = max(d.textlength(val, font=fv), lw) + 30
         d.rounded_rectangle([x, y, x + bw, y + 72], 10, outline=(80, 98, 130), width=2, fill=(30, 52, 90))
         spaced(d, (x + 15, y + 12), lab.upper(), fl, (190, 200, 215), 1)
         d.text((x + 15, y + 36), val, font=fv, fill=(255, 255, 255)); x += bw + 12
