@@ -1,4 +1,4 @@
-/* PHARPRO single-SOP checkout (USD 250 each).
+/* PHARPRO SOP and kit checkout (price from <body data-price>, default USD 250).
  * Paste each product's Polar checkout link into CHECKOUT below
  * (Polar → Products → Checkout links → copy). While a link is empty,
  * that page's buy buttons fall back to the contact form so a buyer can still order.
@@ -12,9 +12,17 @@
     "impact-assessment": "https://buy.polar.sh/polar_cl_IZkG9GEZVNHH4tIHtCZpYNGj96osKDMt2l68d2ZCrNz",
     "gamp-categorization": "https://buy.polar.sh/polar_cl_JDFL24XPEzki60M8LG3I0R7TYgA40ARhTrvbL3tjILV",
     "functional-risk-assessment": "https://buy.polar.sh/polar_cl_9kiz6ojUeG8ep35u4uM6Led5BSpR2JSzSu5GL3NqiUF",
-    "supplier-risk-assessment": "https://buy.polar.sh/polar_cl_B68dmttkViHKx0YMj5O04JyCJZF2VPhypfmKW3MGUAw"
+    "supplier-risk-assessment": "https://buy.polar.sh/polar_cl_B68dmttkViHKx0YMj5O04JyCJZF2VPhypfmKW3MGUAw",
+    "csv-project-phase-kit": "",
+    "csv-complete-kit": "",
+    "validation-master-plan-sop": "",
+    "csv-master-plan": "",
+    "design-review": "",
+    "validation-testing": "",
+    "data-migration": ""
   };
   var slug = document.body.getAttribute("data-sop") || "";
+  var price = parseInt(document.body.getAttribute("data-price") || "250", 10) || 250;
   var url = CHECKOUT[slug] || "";
   var ar = document.documentElement.lang === "ar";
   var fallback = (ar ? "/contact/ar/" : "/contact/") + "?service=csv";
@@ -28,7 +36,7 @@
     b.addEventListener("click", function () {
       if (typeof window.pharproTrack === "function") {
         window.pharproTrack(live ? "begin_checkout" : "cta_click", {
-          placement: "sop_" + slug, service: "sop_" + slug, value: 250, currency: "USD"
+          placement: "sop_" + slug, service: "sop_" + slug, value: price, currency: "USD"
         });
       }
     });

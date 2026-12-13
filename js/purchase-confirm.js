@@ -14,7 +14,14 @@
     sop_impact_assessment: { name: "SOP-VA-009 Impact Assessment SOP (Word template)", value: 250, page: "/resources/csv-sop-kit/impact-assessment/" },
     sop_gamp_categorization: { name: "SOP-VA-010 GAMP 5 Categorization SOP (Word template)", value: 250, page: "/resources/csv-sop-kit/gamp-categorization/" },
     sop_functional_risk_assessment: { name: "SOP-VA-011 Functional Risk Assessment SOP (Word template)", value: 250, page: "/resources/csv-sop-kit/functional-risk-assessment/" },
-    sop_supplier_risk_assessment: { name: "SOP-VA-012 Supplier Risk Assessment and Audit SOP (Word template)", value: 250, page: "/resources/csv-sop-kit/supplier-risk-assessment/" }
+    sop_supplier_risk_assessment: { name: "SOP-VA-012 Supplier Risk Assessment and Audit SOP (Word template)", value: 250, page: "/resources/csv-sop-kit/supplier-risk-assessment/" },
+    csv_project_phase_kit: { name: "CSV Project Phase Kit (VMP, CSV Master Plan, Design Review, Testing & Data Migration)", value: 1199, page: "/resources/csv-project-phase-kit/" },
+    csv_complete_kit: { name: "Complete CSV SOP Kit (Concept and Project Phase)", value: 1999, page: "/resources/csv-complete-kit/" },
+    csv_master_plan: { name: "Computerized System Validation Master Plan (CSVMP) (Word template)", value: 450, page: "/resources/csv-project-phase-kit/csv-master-plan/" },
+    sop_validation_master_plan: { name: "SOP-VA-004 How to Write a Validation Master Plan (VMP) SOP (Word template)", value: 250, page: "/resources/csv-project-phase-kit/validation-master-plan-sop/" },
+    sop_design_review: { name: "SOP-VA-013 Computerized System GxP Design Review SOP (Word template)", value: 250, page: "/resources/csv-project-phase-kit/design-review/" },
+    sop_validation_testing: { name: "SOP-VA-014 Testing of GxP Computerized Systems SOP (Word template)", value: 250, page: "/resources/csv-project-phase-kit/validation-testing/" },
+    sop_data_migration: { name: "SOP-VA-015 Computerized System GxP Data Migration SOP (Word template)", value: 250, page: "/resources/csv-project-phase-kit/data-migration/" }
   };
   var q = new URLSearchParams(window.location.search);
   var id = q.get("product");
