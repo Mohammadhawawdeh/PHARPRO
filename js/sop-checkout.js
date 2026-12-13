@@ -13,13 +13,13 @@
     "gamp-categorization": "https://buy.polar.sh/polar_cl_JDFL24XPEzki60M8LG3I0R7TYgA40ARhTrvbL3tjILV",
     "functional-risk-assessment": "https://buy.polar.sh/polar_cl_9kiz6ojUeG8ep35u4uM6Led5BSpR2JSzSu5GL3NqiUF",
     "supplier-risk-assessment": "https://buy.polar.sh/polar_cl_B68dmttkViHKx0YMj5O04JyCJZF2VPhypfmKW3MGUAw",
-    "csv-project-phase-kit": "",
-    "csv-complete-kit": "",
-    "validation-master-plan-sop": "",
-    "csv-master-plan": "",
-    "design-review": "",
-    "validation-testing": "",
-    "data-migration": ""
+    "csv-project-phase-kit": "https://buy.polar.sh/polar_cl_hqI43tV4RwI7dYzOBaOVsU7WEaK8VbsJZWtJL4CSySK",
+    "csv-complete-kit": "https://buy.polar.sh/polar_cl_4LHiQWRben8voBNNa03N0c2YvzxwKNpUawnq41R9ZWx",
+    "validation-master-plan-sop": "https://buy.polar.sh/polar_cl_kggR7d8xbNjPSg8Ki2sHDOz6w6WQ9DTrSwH4j3Rptvv",
+    "csv-master-plan": "https://buy.polar.sh/polar_cl_BxNSal8MSuNqiccGdDy0oKiqQHJ0YRkJUkUCr02FILs",
+    "design-review": "https://buy.polar.sh/polar_cl_W8hTYpftQ3jXcNQdXMY4EGAQHva5MnDTJHrxO30bRQX",
+    "validation-testing": "https://buy.polar.sh/polar_cl_wz5McouhEYXk5xrqPnZp4uKIB7Fpve3VI1VyN2IUney",
+    "data-migration": "https://buy.polar.sh/polar_cl_7l50awojaUrLMRzjhOpZtS7i2GTwKKKWeRtjA1MI3wA"
   };
   var slug = document.body.getAttribute("data-sop") || "";
   var price = parseInt(document.body.getAttribute("data-price") || "250", 10) || 250;
