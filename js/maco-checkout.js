@@ -13,7 +13,7 @@
   for (var i = 0; i < buttons.length; i++) {
     var b = buttons[i];
     b.setAttribute("href", live ? CHECKOUT_URL : fallback);
-    if (live) { b.setAttribute("rel", "noopener"); }
+    if (live) { b.setAttribute("rel", "nofollow noopener"); }
     b.addEventListener("click", function () {
       if (typeof window.pharproTrack === "function") {
         window.pharproTrack(live ? "begin_checkout" : "cta_click", {
