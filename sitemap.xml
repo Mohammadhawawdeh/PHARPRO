@@ -47,7 +47,7 @@
   </url>
   <url>
     <loc>https://pharpro.co/geo/</loc>
-    <lastmod>2026-08-25</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.80</priority>
   </url>
   <url>
@@ -735,5 +735,95 @@
     <loc>https://pharpro.co/insights/remote-csv-data-integrity-consulting-uk/</loc>
     <lastmod>2026-12-24</lastmod>
     <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://pharpro.co/geo/south-africa/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://pharpro.co/geo/australia/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://pharpro.co/geo/new-zealand/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://pharpro.co/geo/canada/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://pharpro.co/geo/turkey/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://pharpro.co/geo/pakistan/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://pharpro.co/geo/serbia/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://pharpro.co/geo/netherlands/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://pharpro.co/geo/denmark/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://pharpro.co/geo/norway/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://pharpro.co/geo/greece/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://pharpro.co/geo/greenland/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://pharpro.co/geo/iraq/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://pharpro.co/geo/syria/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://pharpro.co/geo/lebanon/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://pharpro.co/geo/iraq/ar/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://pharpro.co/geo/syria/ar/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://pharpro.co/geo/lebanon/ar/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.7</priority>
   </url>
 </urlset>
