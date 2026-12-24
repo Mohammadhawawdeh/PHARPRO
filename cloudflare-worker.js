@@ -30,7 +30,7 @@ const PERMANENT_REDIRECTS = new Map([
 
 // Short links used in social posts; 302 so they can point to the next event later.
 const TEMPORARY_REDIRECTS = new Map([
-  ["/register", "/register/csv-training-december-2026/"],
+  ["/register", "/services/training/csv/"],
   ["/maco", "/insights/cleaning-validation-maco-acceptance-criteria/"],
   ["/sops", "/resources/csv-sop-kit/"],
 ]);
