@@ -19,3 +19,7 @@ Each week: 1 carousel, 1 tip image, 1 product or training post; a short Reel eve
 - Reel: tools/social_reel.py render(scenes, out.mp4) (1080x1920, 30 fps, silent AAC track); see tools/examples_maco_reel.py. Instagram: metadata.instagram.type "reel", shouldShareToFeed true; Facebook: metadata.facebook.type "reel"; LinkedIn: plain video post.
 - Video upload (updated 24 Dec 2026): create_post now takes media by Buffer asset id. Upload each file with upload_asset `url`. pharpro.co answers 403 to Buffer for MP4 files, so upload videos from https://raw.githubusercontent.com/Mohammadhawawdeh/pharpro/main/images/social/<file>.mp4 (works, status "ready"). Images and PDFs upload fine from pharpro.co URLs.
 - Flyers supplied by the owner (e.g. images/social/csv-training-dec-2026-flyer.png) are used as-is on LinkedIn and Facebook; for Instagram split them into 4:5 slides.
+
+## Ready, not yet posted (as of 24 Dec 2026)
+- IQ/OQ/PQ carousel: images/social/iq-oq-pq-carousel/ (6 PNG slides + iq-oq-pq-carousel.pdf), facts from insights/iq-oq-pq-guide.
+- GxP Determination SOP (SOP-VA-008, USD 250) Reel: images/social/gxp-determination-sop-reel.mp4 (21 s), script tools/examples_gxp_sop_reel.py; page resources/csv-sop-kit/gxp-determination/.
