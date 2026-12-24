@@ -134,7 +134,7 @@ function withSiteHeaders(response, pathname) {
     "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://assets.calendly.com https://static.cloudflareinsights.com",
     "font-src 'self' https://fonts.gstatic.com",
     "img-src 'self' data: https:",
-    "connect-src 'self' https://api.web3forms.com https://www.google-analytics.com https://*.google-analytics.com https://cloudflareinsights.com",
+    "connect-src 'self' https://api.web3forms.com https://*.sibforms.com https://www.google-analytics.com https://*.google-analytics.com https://cloudflareinsights.com",
     "frame-src https://assets.calendly.com https://calendly.com https://www.youtube.com",
     "form-action 'self' https://api.web3forms.com",
     "frame-ancestors 'none'",
