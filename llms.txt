@@ -207,6 +207,7 @@ PHARPRO publishes practical pharmaceutical compliance articles at https://pharpr
 - [GMP Data Integrity Requirements for Pharma](https://pharpro.co/insights/data-integrity-gmp-requirements/): GMP data-integrity requirements for governance, ALCOA+, audit trails, access, review, backup, investigations and sustainable remediation.
 - [21 CFR Part 11 Audit Trail Requirements](https://pharpro.co/insights/21-cfr-part-11-audit-trail-requirements/): FDA's audit trail requirements under 21 CFR Part 11 - what must be captured, reviewed, and retained.
 - [IQ OQ PQ: The Complete Guide to Pharmaceutical Qualification](https://pharpro.co/insights/iq-oq-pq-guide/): Installation, Operational, and Performance Qualification explained - protocols, acceptance criteria, and regulatory expectations.
+- [Process Validation Lifecycle: PPQ and CPV](https://pharpro.co/insights/process-validation-lifecycle-ppq-cpv/): Three-stage lifecycle — process design, PPQ batch numbers and sampling, continued/ongoing process verification (FDA 2011, EU GMP Annex 15).
 - [GAMP 5 Risk Categories Explained: Category 1-5 Guide](https://pharpro.co/insights/gamp5-risk-categories-explained/): How to classify computerised systems under GAMP 5 risk categories and what validation effort each category requires.
 - [How to Write a User Requirements Specification (URS)](https://pharpro.co/insights/how-to-write-urs-computerised-system/): Practical guide to writing a URS aligned with FDA 21 CFR Part 11, EU GMP Annex 11, and ISPE GAMP 5.
 - [Risk Assessment for Computerised Systems](https://pharpro.co/insights/risk-assessment-computerised-systems/): How to conduct a risk assessment for computerised systems under GAMP 5 - methodology, tools, and documentation.
@@ -311,6 +312,7 @@ PHARPRO's full service catalogue, key insight articles, case studies and contact
 - [تحقق HVAC وتأهيل الغرف النظيفة الدوائية](https://pharpro.co/insights/hvac-validation-pharmaceutical/ar/)
 - [تصنيف الغرف النظيفة وفق ISO 14644-1](https://pharpro.co/insights/cleanroom-classification-iso-14644/ar/)
 - [شرح IQ OQ PQ: ما الذي تتطلبه كل مرحلة تأهيل](https://pharpro.co/insights/iq-oq-pq-guide/ar/)
+- [دورة حياة التحقق من العملية: PPQ وCPV](https://pharpro.co/insights/process-validation-lifecycle-ppq-cpv/ar/)
 - [شراكة تسويق الأدوية في الأردن](https://pharpro.co/insights/medicine-marketing-jordan-partnership/ar/)
 - [الاستعداد للتفتيش الدوائي: دليل تحضير الموقع من 7 خطوات](https://pharpro.co/insights/pharmaceutical-inspection-readiness/ar/)
 - [خدمات رسم الخرائط الحرارية الدوائية](https://pharpro.co/services/temperature-mapping/ar/)

@@ -254,6 +254,7 @@ const INSIGHT_SLUGS = [
   "cleanroom-classification-iso-14644",
   "air-balance-air-change-project-damascus-syria",
   "gsdp-project-nuclear-pharma-warehouse-amman-jordan",
+  "process-validation-lifecycle-ppq-cpv",
 ];
 INSIGHT_SLUGS.forEach((slug) => {
   app.get([`/insights/${slug}`, `/insights/${slug}/`], (req, res) => {
