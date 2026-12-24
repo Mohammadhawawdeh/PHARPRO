@@ -438,15 +438,15 @@ function renderResults() {
     riskLabel = 'High Risk';
     headline = 'Your site has critical compliance gaps.';
     body = 'With ' + noCount + ' of 10 areas needing attention, your site faces a high risk of major or critical observations at the next inspection. These gaps need structured remediation  -  not just paper fixes.';
-    primaryCta = { href: '/contact/', label: 'Book Free Gap Assessment', icon: 'arrow' };
-    secondaryCta = { href: '/resources/compliance-checklist/', label: 'Download the 50-Question Checklist', icon: 'download' };
+    primaryCta = { href: '/contact/?service=inspection-readiness', label: 'Plan an Inspection Readiness Sprint', icon: 'arrow' };
+    secondaryCta = { href: '/contact/?service=qa', label: 'Book a Free Gap Assessment', icon: 'arrow' };
   } else if (yesCount <= 7) {
     risk = 'medium';
     riskLabel = 'Medium Risk';
     headline = 'Your site has notable gaps to address.';
     body = 'You\'re on the right track with ' + yesCount + ' areas in order, but ' + noCount + ' gaps could lead to observations  -  or even warning letters  -  if left unaddressed before your next inspection.';
-    primaryCta = { href: '/resources/compliance-checklist/', label: 'Download the 50-Question Checklist', icon: 'download' };
-    secondaryCta = { href: '/contact/', label: 'Book a Free Gap Discussion', icon: 'arrow' };
+    primaryCta = { href: '/contact/?service=inspection-readiness', label: 'Close These Gaps Before Your Inspection', icon: 'arrow' };
+    secondaryCta = { href: '/resources/compliance-checklist/', label: 'Download the 50-Question Checklist', icon: 'download' };
   } else {
     risk = 'low';
     riskLabel = 'Low Risk';
@@ -501,6 +501,7 @@ function renderResults() {
     '<h2 class="result-h2">' + escHtml(headline) + '</h2>' +
     '<p class="result-p">' + escHtml(body) + '</p>' +
     gapHtml +
+    ((risk === 'high' || risk === 'medium') ? '<p class="result-p" style="margin-bottom:18px;font-weight:600;color:var(--navy)">If your next inspection or customer audit is within 3 months, start now: structured remediation usually takes several weeks before the evidence is ready.</p>' : '') +
     '<div class="result-ctas">' +
       '<a href="' + primaryCta.href + '" class="btn-primary-lg" onclick="trackResultCta(\'' + primaryCta.href + '\',\'' + risk + '\')">' +
         (primaryCta.icon === 'download' ? iconDownload : iconArrow) +
