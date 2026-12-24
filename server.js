@@ -255,6 +255,8 @@ const INSIGHT_SLUGS = [
   "air-balance-air-change-project-damascus-syria",
   "gsdp-project-nuclear-pharma-warehouse-amman-jordan",
   "process-validation-lifecycle-ppq-cpv",
+  "remote-csv-validation-consulting-usa",
+  "remote-csv-data-integrity-consulting-uk",
 ];
 INSIGHT_SLUGS.forEach((slug) => {
   app.get([`/insights/${slug}`, `/insights/${slug}/`], (req, res) => {
