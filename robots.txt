@@ -4,5 +4,6 @@ Disallow: /api/
 Disallow: /.git/
 Disallow: /thank-you/
 Disallow: /cdn-cgi/
+Disallow: /resources/pharpro-maco-worked-example.pdf
 
 Sitemap: https://pharpro.co/sitemap.xml
