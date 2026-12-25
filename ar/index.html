@@ -34,7 +34,7 @@
 .hv2-reply{margin-top:6px;color:#1f7a4d;font-weight:600;font-size:.85rem}
 .hv2-router{margin-top:48px}
 .hv2-router-q{font-weight:700;color:var(--n);font-size:1.05rem;margin:0 0 14px}
-.hv2-router-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.hv2-router-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}@media(max-width:1100px){.hv2-router-grid{grid-template-columns:repeat(2,1fr)}}
 .hv2-tile{display:flex;flex-direction:column;gap:8px;padding:22px 22px 20px;background:#fff;border-radius:18px;text-decoration:none;box-shadow:0 1px 0 rgba(35,58,94,.06),0 8px 24px rgba(35,58,94,.06);transition:transform .2s ease,box-shadow .2s ease}
 .hv2-tile:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(35,58,94,.12)}
 .hv2-tile-k{font-weight:800;color:var(--n);font-size:1.08rem}
@@ -104,6 +104,11 @@
       <a class="hv2-tile" href="/contact/ar/?service=inspection-readiness"><span class="hv2-tile-k">تفتيش أو تدقيق قادم</span><span class="hv2-tile-t">أغلق الفجوات قبل أن يجدها المفتش.</span><span class="hv2-tile-a">خطّط لبرنامج استعداد مكثف &lsaquo;</span></a>
       <a class="hv2-tile" href="/services/csv/ar/"><span class="hv2-tile-k">نظام يحتاج إلى تحقق</span><span class="hv2-tile-t">تحقق من أنظمة مثل LIMS وERP وBMS وفق متطلبات GAMP 5 وAnnex 11.</span><span class="hv2-tile-a">خدمات CSV &lsaquo;</span></a>
       <a class="hv2-tile" href="/products/ar/"><span class="hv2-tile-k">إجراءات جاهزة اليوم</span><span class="hv2-tile-t">قوالب إجراءات CSV قابلة للتعديل وتنزيل فوري.</span><span class="hv2-tile-a">تسوّق القوالب &lsaquo;</span></a>
+          <a class="hv2-tile" href="/services/dvs/ar/" onclick="window.pharproTrack&&pharproTrack('cta_click',{placement:'home_router_ar',service:'dvs'})">
+            <span class="hv2-tile-k">برنامج التحقق</span>
+            <span class="hv2-tile-t">منصة PHARPRO DVS بالذكاء الاصطناعي لإعداد متطلبات المستخدم وتقييم المخاطر وسيناريوهات الاختبار ومصفوفة التتبع.</span>
+            <span class="hv2-tile-a">تعرّف على DVS &lsaquo;</span>
+          </a>
     </div>
   </div>
 </div></section>
