@@ -13,6 +13,7 @@ function init(){
  document.head.appendChild(st);
  var anchor=document.querySelector('.quote-alt')||document.querySelector('.mgr')||buy;
  anchor.parentNode.insertBefore(d,anchor.nextSibling);
+ var qa=document.querySelector('.quote-alt');if(qa)qa.style.display='none';
  d.addEventListener('toggle',function(){if(d.open){try{window.pharproTrack&&pharproTrack('invoice_box_open',{product:prod})}catch(x){}}});
  var f=d.querySelector('form'),s=d.querySelector('.ibx-s');
  f.addEventListener('submit',async function(e){
