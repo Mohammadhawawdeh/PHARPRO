@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="format-detection" content="telephone=no, address=no" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>GAMP 5 Software Categories 1, 3, 4 and 5 Explained | PHARPRO</title>
-  <meta name="description" content="GAMP 5 categories 1, 3, 4 and 5 with examples, what changed in the Second Edition (2022), where SaaS fits and how each category scales CSV validation effort." />
+  <title>GAMP 5 Categories and Risk-Based Validation Explained | PHARPRO</title>
+  <meta name="description" content="GAMP 5 software categories 1, 3, 4 and 5 with examples, how to run a GAMP 5 risk assessment, where SaaS fits and how each category scales validation effort." />
   <meta name="keywords" content="gamp 5 software categories, gamp 5 risk classification, gamp 5 second edition, pharmaceutical software validation, csv gamp 5, gamp 5 category 4, gamp 5 category 5, PHARPRO" />
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
   <link rel="canonical" href="https://pharpro.co/insights/gamp5-risk-categories-explained/" />
@@ -16,8 +16,8 @@
   <meta name="author" content="Mohammad Awawdeh, PHARPRO Consultation Company" />
   <meta property="og:type" content="article" />
   <meta property="og:url" content="https://pharpro.co/insights/gamp5-risk-categories-explained/" />
-  <meta property="og:title" content="GAMP 5 Software Categories 1, 3, 4 and 5 Explained | PHARPRO" />
-  <meta property="og:description" content="GAMP 5 categories 1, 3, 4 and 5 with examples, what changed in the Second Edition (2022), where SaaS fits and how each category scales CSV validation effort." />
+  <meta property="og:title" content="GAMP 5 Categories and Risk-Based Validation Explained | PHARPRO" />
+  <meta property="og:description" content="GAMP 5 software categories 1, 3, 4 and 5 with examples, how to run a GAMP 5 risk assessment, where SaaS fits and how each category scales validation effort." />
   <meta property="og:image" content="https://pharpro.co/images/og-csv.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -29,8 +29,8 @@
   <meta property="article:author" content="Mohammad Awawdeh" />
   <meta property="article:section" content="CSV & Validation" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="GAMP 5 Software Categories 1, 3, 4 and 5 Explained | PHARPRO" />
-  <meta name="twitter:description" content="GAMP 5 categories 1, 3, 4 and 5 with examples, what changed in the Second Edition (2022), where SaaS fits and how each category scales CSV validation effort." />
+  <meta name="twitter:title" content="GAMP 5 Categories and Risk-Based Validation Explained | PHARPRO" />
+  <meta name="twitter:description" content="GAMP 5 software categories 1, 3, 4 and 5 with examples, how to run a GAMP 5 risk assessment, where SaaS fits and how each category scales validation effort." />
   <meta name="twitter:image" content="https://pharpro.co/images/og-csv.png" />
   <meta name="twitter:site" content="@pharprocc" />
   <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png" />
@@ -413,7 +413,7 @@ body.rtl .mob-nav{text-align:right}
         <div class="nav-dropdown-menu">
           <a href="/services/csv/" data-i18n="nav_csv">CSV Validation</a>
           <a href="/services/qa/" data-i18n="nav_qa">QA &amp; Gap Assessment</a>
-          <a href="/services/cqv/" data-i18n="nav_cqv">CQV &amp; Thermal Mapping</a><a href="/services/supplier-qualification/">Procurement &amp; Supplier Audits</a>
+          <a href="/services/cqv/" data-i18n="nav_cqv">CQV &amp; IQ/OQ/PQ</a><a href="/services/temperature-mapping/">Temperature Mapping</a><a href="/services/supplier-qualification/">Pharma Procurement Consulting</a>
         </div>
       </div>
       <a href="/services/training/" data-i18n="nav_training">Training</a>
@@ -435,7 +435,7 @@ body.rtl .mob-nav{text-align:right}
   <nav class="mob-nav" id="mobNav" aria-label="Mobile navigation">
     <a href="/services/csv/" data-i18n="nav_csv">CSV Validation</a>
     <a href="/services/qa/" data-i18n="nav_qa">QA &amp; Gap Assessment</a>
-    <a href="/services/cqv/" data-i18n="nav_cqv">CQV &amp; Thermal Mapping</a><a href="/services/supplier-qualification/">Procurement &amp; Supplier Audits</a>
+    <a href="/services/cqv/" data-i18n="nav_cqv">CQV &amp; IQ/OQ/PQ</a><a href="/services/temperature-mapping/">Temperature Mapping</a><a href="/services/supplier-qualification/">Pharma Procurement Consulting</a>
     <a href="/services/training/" data-i18n="nav_training">Training</a>
     <a href="/services/dvs/" data-i18n="nav_dvs">DVS Software</a>
     <a href="/insights/" class="active" data-i18n="nav_insights">Compliance Insights</a>
@@ -806,7 +806,7 @@ body.rtl .mob-nav{text-align:right}
       <nav aria-label="Footer links" style="display:flex;gap:20px;flex-wrap:wrap;">
         <a href="/services/csv/">CSV Validation</a>
         <a href="/services/qa/">QA &amp; Gap Assessment</a>
-        <a href="/services/cqv/">CQV &amp; Thermal Mapping</a><a href="/services/supplier-qualification/">Procurement &amp; Supplier Audits</a>
+        <a href="/services/cqv/">CQV &amp; IQ/OQ/PQ</a><a href="/services/supplier-qualification/">Pharma Procurement Consulting</a>
         <a href="/services/training/">Training</a>
         <a href="/services/dvs/">DVS Software</a>
         <a href="/insights/">Insights</a>
@@ -834,7 +834,7 @@ const T = {
     "nav_services": "Services",
     "nav_csv": "CSV Validation",
     "nav_qa": "QA &amp; Gap Assessment",
-    "nav_cqv": "CQV &amp; Thermal Mapping",
+    "nav_cqv": "CQV &amp; IQ/OQ/PQ",
     "nav_training": "Training",
     "nav_dvs": "DVS Software",
     "nav_insights": "Insights",
@@ -869,7 +869,7 @@ const T = {
     "nav_services": "الخدمات",
     "nav_csv": "التحقق من CSV",
     "nav_qa": "ضمان الجودة",
-    "nav_cqv": "CQV والخرائط الحرارية",
+    "nav_cqv": "CQV وتأهيل IQ/OQ/PQ",
     "nav_training": "التدريب",
     "nav_dvs": "برنامج DVS",
     "nav_insights": "المقالات",

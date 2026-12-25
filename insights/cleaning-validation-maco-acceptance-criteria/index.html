@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="format-detection" content="telephone=no, address=no" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MACO Calculation: Formula, Example and HBEL Limits | PHARPRO</title>
-  <meta name="description" content="MACO formula and worked steps for cleaning validation: HBEL/PDE, 1/1000 dose and 10 ppm methods, surface, swab and rinse limits and worst-case product selection." />
+  <title>MACO in Cleaning Validation: Formula + Worked Example | PHARPRO</title>
+  <meta name="description" content="How to calculate MACO in cleaning validation: the formula, a worked example, HBEL/PDE vs 1/1000 dose vs 10 ppm, swab and rinse limits, plus an Excel MACO calculator." />
   <meta name="keywords" content="cleaning validation pharmaceutical, maco calculation, cleaning validation acceptance criteria, pharmaceutical cleaning validation guide, maco pharmaceutical, swab sampling cleaning validation, PHARPRO" />
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
   <link rel="canonical" href="https://pharpro.co/insights/cleaning-validation-maco-acceptance-criteria/" />
@@ -16,8 +16,8 @@
   <meta name="author" content="Mohammad Awawdeh, PHARPRO Consultation Company" />
   <meta property="og:type" content="article" />
   <meta property="og:url" content="https://pharpro.co/insights/cleaning-validation-maco-acceptance-criteria/" />
-  <meta property="og:title" content="MACO Calculation: Formula, Example and HBEL Limits | PHARPRO" />
-  <meta property="og:description" content="MACO formula and worked steps for cleaning validation: HBEL/PDE, 1/1000 dose and 10 ppm methods, surface, swab and rinse limits and worst-case product selection." />
+  <meta property="og:title" content="MACO in Cleaning Validation: Formula + Worked Example | PHARPRO" />
+  <meta property="og:description" content="How to calculate MACO in cleaning validation: the formula, a worked example, HBEL/PDE vs 1/1000 dose vs 10 ppm, swab and rinse limits, plus an Excel MACO calculator." />
   <meta property="og:image" content="https://pharpro.co/images/og-training.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -29,8 +29,8 @@
   <meta property="article:author" content="Mohammad Awawdeh" />
   <meta property="article:section" content="Cleaning Validation" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="MACO Calculation: Formula, Example and HBEL Limits | PHARPRO" />
-  <meta name="twitter:description" content="MACO formula and worked steps for cleaning validation: HBEL/PDE, 1/1000 dose and 10 ppm methods, surface, swab and rinse limits and worst-case product selection." />
+  <meta name="twitter:title" content="MACO in Cleaning Validation: Formula + Worked Example | PHARPRO" />
+  <meta name="twitter:description" content="How to calculate MACO in cleaning validation: the formula, a worked example, HBEL/PDE vs 1/1000 dose vs 10 ppm, swab and rinse limits, plus an Excel MACO calculator." />
   <meta name="twitter:image" content="https://pharpro.co/images/og-training.png" />
   <meta name="twitter:site" content="@pharprocc" />
   <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png" />
@@ -360,7 +360,7 @@ body.rtl .mob-nav{text-align:right}
         <div class="nav-dropdown-menu">
           <a href="/services/csv/" data-i18n="nav_csv">CSV Validation</a>
           <a href="/services/qa/" data-i18n="nav_qa">QA &amp; Gap Assessment</a>
-          <a href="/services/cqv/" data-i18n="nav_cqv">CQV &amp; Thermal Mapping</a><a href="/services/supplier-qualification/">Procurement &amp; Supplier Audits</a>
+          <a href="/services/cqv/" data-i18n="nav_cqv">CQV &amp; IQ/OQ/PQ</a><a href="/services/temperature-mapping/">Temperature Mapping</a><a href="/services/supplier-qualification/">Pharma Procurement Consulting</a>
         </div>
       </div>
       <a href="/services/training/" data-i18n="nav_training">Training</a>
@@ -382,7 +382,7 @@ body.rtl .mob-nav{text-align:right}
   <nav class="mob-nav" id="mobNav" aria-label="Mobile navigation">
     <a href="/services/csv/" data-i18n="nav_csv">CSV Validation</a>
     <a href="/services/qa/" data-i18n="nav_qa">QA &amp; Gap Assessment</a>
-    <a href="/services/cqv/" data-i18n="nav_cqv">CQV &amp; Thermal Mapping</a><a href="/services/supplier-qualification/">Procurement &amp; Supplier Audits</a>
+    <a href="/services/cqv/" data-i18n="nav_cqv">CQV &amp; IQ/OQ/PQ</a><a href="/services/temperature-mapping/">Temperature Mapping</a><a href="/services/supplier-qualification/">Pharma Procurement Consulting</a>
     <a href="/services/training/" data-i18n="nav_training">Training</a>
     <a href="/services/dvs/" data-i18n="nav_dvs">DVS Software</a>
     <a href="/insights/" class="active" data-i18n="nav_insights">Compliance Insights</a>
@@ -564,9 +564,9 @@ body.rtl .mob-nav{text-align:right}
           <div class="rs-grid">
         <div class="rs-card">
           <div class="rs-cat">Consulting</div>
-          <h3 class="rs-title"><a href="/services/cqv/">CQV & Thermal Mapping</a></h3>
+          <h3 class="rs-title"><a href="/services/cqv/">CQV & IQ/OQ/PQ</a></h3>
           <p class="rs-desc">Equipment and facility qualification (IQ/OQ/PQ) and thermal distribution studies for controlled pharmaceutical environments.</p>
-          <a href="/services/cqv/" class="rs-link" aria-label="Learn more about CQV & Thermal Mapping">Learn more →</a>
+          <a href="/services/cqv/" class="rs-link" aria-label="Learn more about CQV & IQ/OQ/PQ">Learn more →</a>
         </div>
       <div class="rs-card">
           <div class="rs-cat">Training</div>
@@ -858,7 +858,7 @@ body.rtl .mob-nav{text-align:right}
       <nav aria-label="Footer links" style="display:flex;gap:20px;flex-wrap:wrap;">
         <a href="/services/csv/">CSV Validation</a>
         <a href="/services/qa/">QA &amp; Gap Assessment</a>
-        <a href="/services/cqv/">CQV &amp; Thermal Mapping</a><a href="/services/supplier-qualification/">Procurement &amp; Supplier Audits</a>
+        <a href="/services/cqv/">CQV &amp; IQ/OQ/PQ</a><a href="/services/supplier-qualification/">Pharma Procurement Consulting</a>
         <a href="/services/training/">Training</a>
         <a href="/services/dvs/">DVS Software</a>
         <a href="/insights/">Insights</a>
@@ -886,7 +886,7 @@ const T = {
     "nav_services": "Services",
     "nav_csv": "CSV Validation",
     "nav_qa": "QA &amp; Gap Assessment",
-    "nav_cqv": "CQV &amp; Thermal Mapping",
+    "nav_cqv": "CQV &amp; IQ/OQ/PQ",
     "nav_training": "Training",
     "nav_dvs": "DVS Software",
     "nav_insights": "Insights",
@@ -921,7 +921,7 @@ const T = {
     "nav_services": "الخدمات",
     "nav_csv": "التحقق من CSV",
     "nav_qa": "ضمان الجودة",
-    "nav_cqv": "CQV والخرائط الحرارية",
+    "nav_cqv": "CQV وتأهيل IQ/OQ/PQ",
     "nav_training": "التدريب",
     "nav_dvs": "برنامج DVS",
     "nav_insights": "المقالات",
