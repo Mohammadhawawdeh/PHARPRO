@@ -21,6 +21,10 @@
     sop_validation_master_plan: { name: "SOP-VA-004 How to Write a Validation Master Plan (VMP) SOP (Word template)", value: 250, page: "/resources/csv-project-phase-kit/validation-master-plan-sop/" },
     sop_design_review: { name: "SOP-VA-013 Computerized System GxP Design Review SOP (Word template)", value: 250, page: "/resources/csv-project-phase-kit/design-review/" },
     sop_validation_testing: { name: "SOP-VA-014 Testing of GxP Computerized Systems SOP (Word template)", value: 250, page: "/resources/csv-project-phase-kit/validation-testing/" },
+    form_urs: { name: "URS Template Forms for Computerized Systems (Word)", value: 49, page: "/products/#forms" },
+    form_cstm: { name: "Traceability Matrix Template for Computerized Systems (Word)", value: 39, page: "/products/#forms" },
+    form_gxp: { name: "GxP Determination and GAMP 5 Categorization Forms (Word)", value: 39, page: "/products/#forms" },
+    form_sup: { name: "Supplier Assessment and Audit Forms for GxP Systems (Word)", value: 49, page: "/products/#forms" },
     sop_data_migration: { name: "SOP-VA-015 Computerized System GxP Data Migration SOP (Word template)", value: 250, page: "/resources/csv-project-phase-kit/data-migration/" }
   };
   var q = new URLSearchParams(window.location.search);
