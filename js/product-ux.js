@@ -32,8 +32,9 @@
     var link = bar.querySelector(".pux-b");
     link.addEventListener("click", function (e) { e.preventDefault(); buy.click(); var h = buy.getAttribute("href"); if (h && /polar\.sh/.test(h)) window.location.href = h; });
     document.documentElement.classList.add("pux-on");
-    if ("IntersectionObserver" in window) {
-      new IntersectionObserver(function (en) { bar.classList.toggle("show", !en[0].isIntersecting && en[0].boundingClientRect.top < 0); }).observe(buy);
-    }
+    var tick = false;
+    function upd() { tick = false; bar.classList.toggle("show", buy.getBoundingClientRect().bottom < 0); }
+    window.addEventListener("scroll", function () { if (!tick) { tick = true; requestAnimationFrame(upd); } }, { passive: true });
+    upd();
   });
 })();
