@@ -110,7 +110,7 @@ PHARPRO DVS is an AI-assisted validation lifecycle management SaaS platform for 
 - [Compare to Word/Excel](https://pharpro.co/services/dvs/compare/)
 - [Trust & security](https://pharpro.co/services/dvs/trust/): vendor qualification, audit trail and hosting details
 - [Pilot programme](https://pharpro.co/services/dvs/pilot/)
-- **Platform URL**: https://dvs.pharpro.co
+- **Platform URL**: https://pharpro.co/services/dvs/
 - **Type**: Web-based SaaS (no local installation; onboarding is scoped to access, roles, training and customer qualification needs)
 - **Pricing**:
   - Professional: $253/month (up to 10 concurrent users)
