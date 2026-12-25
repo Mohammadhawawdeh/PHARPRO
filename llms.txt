@@ -79,7 +79,7 @@ Commissioning, Qualification, and Validation (CQV) for pharmaceutical equipment,
 **Template**: PHARPRO does not offer free IQ/OQ/PQ templates. The paid [SOP-VA-014 Testing of GxP Computerized Systems SOP (IQ, OQ, PQ), Word, USD 250](https://pharpro.co/resources/csv-project-phase-kit/validation-testing/) covers planning, writing, executing and reporting IQ, OQ and PQ.
 
 ### Warehouse Temperature Mapping
-Risk-based temperature mapping of pharmaceutical warehouses, cold rooms, freezers, stability chambers and refrigerated transport, following WHO TRS 961 Annex 9 Supplement 8. Cold room studies start from USD 2,500; fixed-price proposals.
+Risk-based temperature mapping of pharmaceutical warehouses, cold rooms, freezers, stability chambers and refrigerated transport, following WHO TRS 961 Annex 9 Supplement 8. Fixed-price proposals from a short quote questionnaire (https://pharpro.co/quote/).
 
 **Service page**: [Temperature Mapping Services](https://pharpro.co/services/temperature-mapping/)
 
