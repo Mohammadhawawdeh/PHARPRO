@@ -84,7 +84,7 @@ Risk-based temperature mapping of pharmaceutical warehouses, cold rooms, freezer
 **Service page**: [Temperature Mapping Services](https://pharpro.co/services/temperature-mapping/)
 
 ### Pharmaceutical Procurement Consulting (Supplier Qualification)
-GMP and quality support for buying from suppliers: supplier audits (remote or on site), supplier assessments, supplier consultation, and GMP criteria and evaluation for tenders and supplier selection. Covers API, excipient, packaging, CMO and laboratory suppliers. Price negotiation stays with the client's purchasing team.
+GMP and quality support for buying from suppliers, centred on supplier assessments and on comparing candidate suppliers side by side and helping the client choose which one to pick (including GMP criteria for tenders). Supplier audits (remote or on site) and supplier consultation are also available. Covers API, excipient, packaging, CMO and laboratory suppliers. Price negotiation stays with the client's purchasing team.
 
 **Service page**: [Pharma Procurement Consulting & Supplier Audits](https://pharpro.co/services/supplier-qualification/)
 
