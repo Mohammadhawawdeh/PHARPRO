@@ -5,7 +5,8 @@
   var KIT = /\/resources\/(csv-sop-kit|csv-project-phase-kit|csv-complete-kit)\/(?:ar\/)?$/.test(location.pathname);
   function ready(fn) { if (document.readyState !== "loading") fn(); else document.addEventListener("DOMContentLoaded", fn); }
   ready(function () {
-    var buy = document.querySelector("[data-buy]");
+    var all = Array.prototype.slice.call(document.querySelectorAll("[data-buy]"));
+    var buy = all.filter(function (b) { return b.getClientRects().length && b.offsetHeight > 0; })[0] || all[0];
     if (!buy) return;
     // 1. Auto-apply LAUNCH15 on the three kits until the offer ends.
     if (KIT && Date.now() < END) {
