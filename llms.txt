@@ -1,6 +1,6 @@
 # PHARPRO Consultation Company
 
-> PHARPRO is a founder-led pharmaceutical compliance consultancy based in Amman, Jordan. We specialise in Computerized System Validation (CSV), Quality Assurance (QA), CQV, thermal mapping, GMP training and AI-assisted validation software. As of August 2026, PHARPRO records 12 completed engagements, two active projects and delivery across seven markets.
+> PHARPRO is a founder-led pharmaceutical compliance consultancy based in Amman, Jordan. We specialise in Computerized System Validation (CSV), 21 CFR Part 11 and data integrity, Quality Assurance (QA) and GMP gap assessments, IQ/OQ/PQ and CQV, warehouse temperature mapping, pharmaceutical procurement consulting (supplier audits and qualification), GMP training, and editable CSV SOP templates. PHARPRO records 12 completed engagements, 6 published case studies and delivery across seven markets.
 
 ## About PHARPRO
 
@@ -9,8 +9,10 @@ PHARPRO Consultation Company was founded to help pharmaceutical manufacturers, d
 - **Founded**: 2023
 - **Headquarters**: Amman, Jordan
 - **PHARPRO markets reached**: Jordan, UAE, Switzerland, Iraq, Egypt, Pakistan and Syria
-- **Active projects**: 2 as of August 2026
-- **Completed engagements**: 12 as of August 2026
+- **Completed engagements**: 12
+- **Published case studies**: 6 (https://pharpro.co/case-studies/)
+- **Legal name**: PHARPRO Consultation Company L.L.C FZ
+- **Founder (Arabic name)**: محمد العواودة
 - **Website**: https://pharpro.co
 - **Email**: info@pharpro.co
 - **Phone/WhatsApp**: +962 79 856 5807
@@ -69,14 +71,29 @@ QA programme reviews, gap assessments against regulatory expectations, SOP devel
 
 **Deliverables**: Gap Assessment Report, CAPA Action Plan, SOP Library Review, Data Integrity Assessment, Inspection Readiness Report.
 
-### CQV & Thermal Mapping
-Commissioning, Qualification, and Validation (CQV) for pharmaceutical equipment and utilities. Thermal mapping of cold chain storage areas, warehouses, and temperature-controlled environments. IQ OQ PQ protocol execution and reporting.
+### IQ/OQ/PQ Qualification & CQV
+Commissioning, Qualification, and Validation (CQV) for pharmaceutical equipment, HVAC, utilities and clean rooms: DQ, IQ, OQ and PQ protocols, execution and reports, remote or on site.
 
-**Service page**: [CQV & Thermal Mapping](https://pharpro.co/services/cqv/)
+**Service page**: [IQ OQ PQ Qualification & CQV Services](https://pharpro.co/services/cqv/)
+
+### Warehouse Temperature Mapping
+Risk-based temperature mapping of pharmaceutical warehouses, cold rooms, freezers, stability chambers and refrigerated transport, following WHO TRS 961 Annex 9 Supplement 8. Cold room studies start from USD 2,500; fixed-price proposals.
+
+**Service page**: [Temperature Mapping Services](https://pharpro.co/services/temperature-mapping/)
+
+### Pharmaceutical Procurement Consulting (Supplier Qualification)
+GMP and quality support for buying from suppliers: supplier audits (remote or on site), supplier assessments, supplier consultation, and GMP criteria and evaluation for tenders and supplier selection. Covers API, excipient, packaging, CMO and laboratory suppliers. Price negotiation stays with the client's purchasing team.
+
+**Service page**: [Pharma Procurement Consulting & Supplier Audits](https://pharpro.co/services/supplier-qualification/)
+
+### 21 CFR Part 11 & Data Integrity Consulting
+Part 11 and EU GMP Annex 11 gap assessments, audit trail review, electronic signature controls and data integrity remediation.
+
+**Service page**: [21 CFR Part 11 Consulting](https://pharpro.co/services/21-cfr-part-11-consulting/)
 
 **Typical clients**: Pharmaceutical warehouses, cold chain distributors, manufacturers qualifying new equipment or facilities.
 
-**Deliverables**: Thermal Mapping Study Report, IQ/OQ/PQ Protocols, Equipment Qualification Reports, Facility Qualification Documentation.
+**Deliverables**: IQ/OQ/PQ Protocols and Reports, Equipment Qualification Reports, Facility Qualification Documentation, Temperature Mapping Study Report.
 
 ### GMP Training
 Good Manufacturing Practice (GMP) training programmes customised for pharmaceutical teams. Covers data integrity, cleaning validation, equipment qualification, and regulatory frameworks.
@@ -90,7 +107,7 @@ Good Manufacturing Practice (GMP) training programmes customised for pharmaceuti
 
 **Delivery formats**: Online (live instructor-led) and on-site at client facility. English and Arabic.
 
-- [CSV Training, Amman, 22–23 December 2026](https://pharpro.co/register/csv-training-december-2026/): Two-day in-person Computerized System Validation training at the Geneva Hotel, Amman: GAMP 5, EU GMP Annex 11, 21 CFR Part 11, data integrity and risk-based validation. Registration page.
+- Public CSV training: the December 2026 Amman course has taken place; next dates to be announced on the [training page](https://pharpro.co/services/training/).
 
 ### Pharma Digital Support
 Compliance-first digital transformation for regulated pharmaceutical operations. Services cover:
@@ -145,7 +162,8 @@ PHARPRO serves clients across:
 - **Egypt** (Cairo and nationwide) — https://pharpro.co/geo/egypt/
 - **Saudi Arabia** (KSA) — https://pharpro.co/geo/ksa/
 - **United Arab Emirates** (UAE) — https://pharpro.co/geo/uae/
-- **Kuwait, Bahrain, Iraq** — via remote and periodic on-site delivery
+- **Kuwait, Bahrain, Iraq, Syria, Lebanon** — via remote and periodic on-site delivery
+- **Europe, UK, US, Canada, Australia, South Africa and others** — remote delivery; see the [country pages](https://pharpro.co/geo/)
 - **Global** — remote delivery available worldwide
 
 ## Frequently Asked Questions
@@ -267,6 +285,10 @@ PHARPRO publishes practical pharmaceutical compliance articles at https://pharpr
 - [PHARPRO June 2026 Company Update](https://pharpro.co/insights/pharpro-latest-news-june-2026/): DVS-PQR launch, GAMP 5 validation work, thermal-mapping training in Pakistan and regional client activity.
 
 Full, always-current article index: https://pharpro.co/insights/
+
+## Purchase terms
+
+All templates are instant downloads with a company licence. Every purchase includes a 14-day file guarantee: if a file does not open, is damaged or incomplete, email info@pharpro.co within 14 days for a replacement or full refund. Quotations, purchase orders and bank transfer are available on request via https://pharpro.co/contact/. A free 7-page sample SOP is available on each product page.
 
 ## Free Resources
 
